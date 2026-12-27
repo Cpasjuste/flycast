@@ -102,6 +102,7 @@ Option<bool> FixUpscaleBleedingEdge(CORE_OPTION_NAME "_fix_upscale_bleeding_edge
 // Misc
 
 Option<bool> SerialConsole("");
+Option<std::string, false> HardDiskPath("");
 Option<bool> SerialPTY("");
 Option<bool> UseReios(CORE_OPTION_NAME "_hle_bios");
 
